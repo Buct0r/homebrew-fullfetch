@@ -3,28 +3,28 @@ class Fullfetch < Formula
   homepage "https://github.com/Buct0r/fullfetch"
   license "MIT"
   
-  version "v3.2.2"
+  version "v3.2.3"
 
   on_macos do
     on_arm do
-      url "https://github.com/Buct0r/fullfetch/releases/download/v3.2.2/fullfetch_Darwin_arm64.tar.gz"
-      sha256 "becdfa5838a50fbae29ed4e8f2e994c5f4015ef3b00fadd9b4db2011c920a90b"
+      url "https://github.com/Buct0r/fullfetch/releases/download/v3.2.3/fullfetch_Darwin_arm64.tar.gz"
+      sha256 "ad14f929310c08e5e259cbbe82a7523a9a624e581485ac77320b7d9ded74655f"
     end
 
     on_intel do
-      url "https://github.com/Buct0r/fullfetch/releases/download/v3.2.2/fullfetch_Darwin_x86_64.tar.gz"
-      sha256 "3878ff7cb8f38b6c3cfce270e8122353554672567fce3946ca1f761b3e34cc95"
+      url "https://github.com/Buct0r/fullfetch/releases/download/v3.2.3/fullfetch_Darwin_x86_64.tar.gz"
+      sha256 "ab92be3b298acdedd7b0256e756b2baf4bf0a4aeb4980e8193eab72ca287f9b3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Buct0r/fullfetch/releases/download/v3.2.2/fullfetch_Linux_arm64.tar.gz"
-      sha256 "60a175ab138e68c9092fe292d9ece9f7e9443b97269f3a59fda0d2a50e5633d2"
+      url "https://github.com/Buct0r/fullfetch/releases/download/v3.2.3/fullfetch_Linux_arm64.tar.gz"
+      sha256 "4286237b44c7b080c3caf78faf9fb506f4e4e1a7201679a190e37dd663fa8e6f"
     end
     on_intel do
-      url "https://github.com/Buct0r/fullfetch/releases/download/v3.2.2/fullfetch_Linux_x86_64.tar.gz"
-      sha256 "54e53c9d5bf6a8943db0de383c3d1c56bc5a8128e84370c8f5e3976c7f85b51a"
+      url "https://github.com/Buct0r/fullfetch/releases/download/v3.2.3/fullfetch_Linux_x86_64.tar.gz"
+      sha256 "33c9bb82b745de7d3907df98ea41d1303ac5c55948aefafde3640c9639e69de9"
     end
   end
 
